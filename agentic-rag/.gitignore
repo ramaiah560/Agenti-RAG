@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.venv/
+data/raw/*
+!data/raw/.gitkeep
+data/ingest_manifest.json
+data/qdrant/

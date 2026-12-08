@@ -1,0 +1,22 @@
+# Core application dependencies (matching pyproject.toml)
+langgraph>=0.6
+langgraph-checkpoint-postgres>=2.0
+langchain>=0.3.25
+langchain-core>=0.3.60
+langchain-groq>=0.2
+langchain-google-genai>=2.1
+docling>=2.40
+tiktoken>=0.9
+pinecone>=6.0
+qdrant-client[fastembed]>=1.14
+fastembed>=0.6
+cohere>=5.15
+tavily-python>=0.7
+psycopg[binary,pool]>=3.2
+fastapi>=0.115
+uvicorn[standard]>=0.34
+pydantic>=2.10
+pydantic-settings>=2.8
+python-dotenv>=1.0
+python-multipart>=0.0.18
+typer>=0.15
